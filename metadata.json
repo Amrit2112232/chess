@@ -1,0 +1,6 @@
+{
+  "name": "Crown Chess",
+  "description": "A refined FIDE-compliant Android chess game featuring a tactical AI opponent, pass-and-play mode, live chess clocks, custom Staunton pieces, and board themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
